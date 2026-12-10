@@ -1,0 +1,40 @@
+[project]
+name = "ayoadeguard"
+version = "0.3.0"
+description = "Local-first command allowlist proxy for AI coding agents"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Ayoade Victor Iyiade" }]
+keywords = ["ai-agents", "ai-safety", "human-in-the-loop", "allowlist", "cli", "security"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/ayoadeiyiade/ayoadeguard-proxy"
+Author = "https://ayoadeiyiade.vercel.app"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ayoadeguard = "ayoadeguard.cli:main"
+
+[tool.setuptools]
+packages = ["ayoadeguard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
